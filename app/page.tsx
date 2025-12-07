@@ -1,13 +1,9 @@
+"use client";
+
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Copy } from "lucide-react";
 import { Button } from "@/components/ui/button";
-
-// Ready for direct deployment in Next.js (App Router)
-export const metadata = {
-  title: "Quantum NotePad",
-  description: "A futuristic text pad for long prompts, ideas, and sharing.",
-};
 
 export default function FuturisticPad() {
   const [text, setText] = useState("");
@@ -29,7 +25,7 @@ export default function FuturisticPad() {
   };
 
   return (
-    <div className="min-h-screen w-full flex flex-col items-center justify-center bg-gradient-to-br from-black via-[#0b0f27] to-[#1e1e2e] p-6">
+    <div className="min-h-screen w-full flex flex-col items-center justify-center bg-gradient-to-br from-[#09090b] via-[#0f0c29] to-[#1b2735] p-6">
       <motion.h1
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -49,7 +45,7 @@ export default function FuturisticPad() {
           value={text}
           onChange={(e) => setText(e.target.value)}
           placeholder="Write your thoughts into the void..."
-          className="w-full min-h-[350px] bg-white/5 backdrop-blur-xl border border-white/10 text-white p-5 rounded-2xl focus:outline-none focus:ring-2 focus:ring-purple-500 shadow-2xl text-lg"
+          className="w-full min-h-[350px] bg-black/40 backdrop-blur-xl border border-white/10 text-white p-5 rounded-2xl focus:outline-none focus:ring-2 focus:ring-purple-500 shadow-2xl text-lg"
         />
 
         <div className="flex items-center justify-between mt-4">
